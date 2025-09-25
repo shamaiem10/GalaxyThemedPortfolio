@@ -1,0 +1,177 @@
+body {
+  margin: 0;
+  font-family: "Trebuchet MS", sans-serif;
+  background: #000;
+  color: #E6E6FA;
+}
+
+header {
+  text-align: center;
+  padding: 30px;
+  background: linear-gradient(to right, #000, #4B0082);
+}
+
+footer {
+  background: #111;
+  color: #888;
+  text-align: center;
+  padding: 15px;
+  margin-top: 40px;
+}
+
+
+nav {
+  text-align: center;
+  background: #111;
+  padding: 15px;
+}
+
+nav a {
+  color: #E6E6FA;
+  margin: 0 15px;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+nav a:hover {
+  color: #BA55D3;
+  text-shadow: 0 0 8px #BA55D3;
+}
+
+
+.intro {
+  max-width: 800px;
+  margin: 50px auto;
+  padding: 30px;
+  background: rgba(75, 0, 130, 0.3);
+  border-radius: 15px;
+  box-shadow: 0 0 20px rgba(186, 85, 211, 0.5);
+  text-align: center;
+}
+
+
+.profile {
+  width: 200px;
+  border-radius: 12px;
+  margin: 0 20px 20px 0;
+}
+
+
+.float-left {
+  float: left;
+}
+
+.float-right {
+  float: right;
+}
+
+.clearfix::after {
+  content: "";
+  display: block;
+  clear: both;
+}
+
+
+.form-container {
+  max-width: 500px;
+  margin: 50px auto;
+  padding: 30px;
+  background: rgba(75, 0, 130, 0.3);
+  border-radius: 15px;
+  box-shadow: 0 0 20px rgba(186, 85, 211, 0.5);
+}
+
+input,
+textarea {
+  width: 100%;
+  padding: 12px;
+  margin: 10px 0;
+  border: none;
+  border-radius: 8px;
+}
+
+button {
+  background: #BA55D3;
+  color: #fff;
+  padding: 12px 20px;
+  border: none;
+  border-radius: 8px;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+button:hover {
+  background: #E6E6FA;
+  color: #000;
+  box-shadow: 0 0 12px #BA55D3;
+}
+
+
+.container {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 30px;
+  margin: 50px;
+}
+
+.card {
+  background: rgba(75, 0, 130, 0.3);
+  border-radius: 15px;
+  padding: 20px;
+  width: 220px;
+  text-align: center;
+  box-shadow: 0 0 15px rgba(186, 85, 211, 0.5);
+}
+
+.card img {
+  width: 200px;
+  height: 150px;
+  object-fit: cover;
+  border-radius: 10px;
+}
+
+
+.skills {
+  max-width: 600px;
+  margin: 50px auto;
+}
+
+.skill {
+  margin-bottom: 25px;
+}
+
+.bar {
+  background: #222;
+  border-radius: 20px;
+  overflow: hidden;
+  height: 20px;
+}
+
+.bar span {
+  display: block;
+  height: 100%;
+  background: linear-gradient(to right, #BA55D3, #E6E6FA);
+}
+
+
+.gallery {
+  margin: 40px auto;
+  max-width: 1000px;
+}
+
+.gallery img {
+  float: left;
+  width: 180px;
+  height: 180px;
+  margin: 10px;
+  border-radius: 12px;
+  object-fit: cover;
+  box-shadow: 0 0 15px rgba(186, 85, 211, 0.5);
+}
+
+.gallery::after {
+  content: "";
+  display: block;
+  clear: both;
+}
